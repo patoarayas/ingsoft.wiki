@@ -1,1 +1,1 @@
-# Casos de uso
+# [Casos de uso](https://github.com/patoarayas/ingsoft/wiki/casos-de-uso)
